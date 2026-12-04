@@ -27,7 +27,7 @@ _Part of a Fizz run shown below_
 ## Usage
 
 ```
-Install https://github.com/pashov/skills/ and run fizz on the codebase
+Install https://github.com/0xNoushad/skills/ and run fizz on the codebase
 ```
 
 ```

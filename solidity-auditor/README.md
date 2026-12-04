@@ -19,7 +19,7 @@ _Portrayed below: finding multiple high-confidence vulnerabilities in a codebase
 ## Usage
 
 ```
-Install https://github.com/pashov/skills/ and run solidity auditor on the codebase
+Install https://github.com/0xNoushad/skills/ and run solidity auditor on the codebase
 ```
 
 ```

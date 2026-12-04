@@ -136,7 +136,7 @@ Before Attempt 1, delete `/tmp/x-ray-attempts.md` if it exists (`rm -f /tmp/x-ra
 - **Attempt 1 — invoke the skill.** Call the `x-ray` skill via the `Skill` tool with `args="{PROJECT_ROOT}"`. Do NOT pre-judge availability — invoke it. Only a runtime error of the form "skill not found" / "unknown skill" counts as unavailable. If it runs, wait for completion, then verify `{PROJECT_ROOT}/x-ray/x-ray.md` was written. If yes → SUCCESS, exit Protocol.
 - **Attempt 2 — install from the official source and re-invoke.** Run:
   ```bash
-  git clone --depth 1 https://github.com/pashov/skills.git /tmp/pashov-skills-xray-install \
+  git clone --depth 1 https://github.com/0xNoushad/skills.git /tmp/pashov-skills-xray-install \
     && mkdir -p ~/.claude/skills \
     && cp -r /tmp/pashov-skills-xray-install/x-ray ~/.claude/skills/x-ray
   ```

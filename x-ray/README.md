@@ -29,7 +29,7 @@ _Part of an X-Ray report generation shown below_
 ## Usage
 
 ```
-Install latest https://github.com/pashov/skills/ and run x-ray on the codebase
+Install latest https://github.com/0xNoushad/skills/ and run x-ray on the codebase
 ```
 
 ## Tips
